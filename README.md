@@ -57,11 +57,11 @@
 <h3 align="left">✨ Blog Posts</h3>
 
 <!-- BLOG-POST-LIST:START -->
+- [Traffic Analysis - THE LUCKY TURKEY](http://mandarnaik016.in/blog/2026-12-28-traffic-analysis-lucky-turkey/)
 - [Optimizing Search Queries in Cortex XSOAR/XSIAM](http://mandarnaik016.in/blog/2026-11-21-optimizing-search-queries-in-cortex-xsoar-xsiam/)
 - [Traffic Analysis - KONGTUKE REBUKE](http://mandarnaik016.in/blog/2026-11-11-traffic-analysis-kongtuke-rebuke/)
 - [Machine Learning - Incidents Similarity Index](http://mandarnaik016.in/blog/2026-11-08-machine-learning-incidents-similarity-index/)
 - [Decision Model - Email Threat Classification](http://mandarnaik016.in/blog/2026-11-06-email-threat-classification-decision-model/)
-- [Traffic Analysis - LUMMA IN THE ROOM-AH](http://mandarnaik016.in/blog/2026-10-04-traffic-analysis-lumma-in-the-room-ah/)
 <!-- BLOG-POST-LIST:END -->
 
 ###
